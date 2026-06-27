@@ -1,6 +1,6 @@
 # md2img — Markdown → PNG
 
-将 Markdown 笔记渲染为极简 PNG 图片。Bear 风格排版，无多余装饰，纯色背景。
+将 Markdown 笔记渲染为极简 PNG 图片。无多余装饰，纯色背景。
 
 ## 用法
 
